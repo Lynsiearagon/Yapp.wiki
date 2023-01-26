@@ -5,11 +5,12 @@ Yapp, a full stack clone of Yelp, is an application that allows for users, custo
 - User can create new account, login, logout
 - User can select "Demo User Login" to navigate site
 - User cannot rate, write reviews, or post photos unless logged in 
+- User can still search for businesses and read reviews without being logged in 
 - Debug
 - Styling
 
 ## 2. Review and Ratings CRUD (02/05, 2 days)
-- Logged in user can create/read/update/delete reviews and ratings for businesses/ services
+- Logged in user can create/read/update/delete reviews and ratings on business's/service's page
 - Debug  
 - Styling 
 
@@ -26,7 +27,7 @@ Yapp, a full stack clone of Yelp, is an application that allows for users, custo
 - Debug
 - Style 
 
-## 5. Business Pages (02/13, 1 day)
+## 5. Business Pages (02/12, 1 day)
 - Use Yelp API/ seed data to create individual business pages 
 - Debug 
 - Style 

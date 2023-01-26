@@ -3,7 +3,7 @@ Welcome to the Yapp wiki!
 
 # Yapp Proposal 
 
-[Yapp Render]() (Coming soon...)
+[Yapp Live]() (Coming soon...)
 
 + [Feature List](feature-list)
 + [Schema](schema)

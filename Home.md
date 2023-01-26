@@ -5,9 +5,9 @@ Welcome to the Yapp wiki!
 
 [Yapp Render]() (Coming soon...)
 
-+ [MVP List] ()
-+ [Schema] ()
-+ [Routes] ()
-+ [Sample State] ()
-+ [Component Hierarchy] ()
-+ [Wireframes] ()
++ [MVP List] (mvp-list)
++ [Schema] (schema)
++ [Routes] (routes)
++ [Sample State] (sample-state)
++ [Component Hierarchy] (component-hierarchy)
++ [Wireframes] (wireframes)

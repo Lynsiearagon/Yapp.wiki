@@ -3,7 +3,7 @@ Yapp, a full stack clone of Yelp, is an application that allows for users, custo
 
 ### 1. User account and demo user account CRUD (02/03, 2 days) 
 - User can create new account, login, logout
-- User can select "Demo User Login" to navigate site
+- User can select "Demo User Login" to use full functionality of site
 - User cannot rate, write reviews, or post photos unless logged in 
 - User can still search for businesses and read reviews without being logged in 
 - Debug

@@ -43,9 +43,12 @@
 | --- | --- | --- |
 | `id` | bigint | not null, primary key |
 | `yapp_id` | bigint | not null, indexed, foreign key | 
+| `yapper_id`| bigint| not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 - `yapp_id` references `yapps`
+- `yapper_id` references 'users'
 - index on `yapp_id`
 - `has_many yapps`
+- `has_many yappers`

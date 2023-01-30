@@ -1,9 +1,9 @@
 Yapp, a full stack clone of Yelp, is an application that allows for users, customers, and clients to rate, review, and publish their experiences of businesses and services they have received.
 
 
-### 1. Hosting on Render (02/03, 0.5 days)
+### 1. Hosting on Render (0.5 days)
 
-### 2. User account and demo user account (02/04, 2 days) 
+### 2. User account and demo user account (02/03, 2 days) 
 - User can create a new account, login and logout
      - Upon unsuccessful sign up or login, errors will be rendered 
 - User can select "Login as Demo User" to use full functionality of site without creating their own account 
@@ -16,13 +16,13 @@ Yapp, a full stack clone of Yelp, is an application that allows for users, custo
 - Debug
 - Style
 
-### 3. Review and Ratings CRUD (02/06, 2 days)
+### 3. Review and Ratings CRUD (02/05, 2 days)
 - Logged in user can create, read, update, and delete a review/rating on a business' page 
 - Logged out user can read other users' reviews left on business' pages 
 - Debug  
 - Style 
 
-### 4. Maps and APIs (02/08, 3 days)
+### 4. Maps and APIs (02/07, 3 days)
 - Research Google Maps API and implement 
 - Create seed data for businesses 
      - Seed data will be rendered on Google Map API element 
@@ -33,7 +33,7 @@ Yapp, a full stack clone of Yelp, is an application that allows for users, custo
 - Debug 
 - Style 
 
-### 5. Search and Filter (02/11, 2 days)
+### 5. Search and Filter (02/10, 2 days)
 - User can search for a specific business by typing in business' name in search bar
      - Ex: "The Metropolitan Museum of Art", "Pete's Tavern", "Equinox"
 - User can search for basic business categories and receive a list of businesses that pertain to that category 
@@ -44,7 +44,7 @@ Yapp, a full stack clone of Yelp, is an application that allows for users, custo
 - Upon receiving list of businesses, user can filter through list to reduce list 
      - Filter selections include: Price, Suggested, Category, Features, Neighborhood, Distance 
 
-### 6. Business Pages/Index (02/13, 3 day)
+### 6. Business Pages/Index (02/12, 3 day)
 - Create seed data for businesses
      - Seed data includes: Business name, Number of reviews (updates accordingly), Business hours, Location, About paragraph, user Reviews, Photos
 - Create business' profiles implementing seed data
@@ -54,7 +54,7 @@ Yapp, a full stack clone of Yelp, is an application that allows for users, custo
 - Debug 
 - Style 
 
-### 7. Production README (02/16, 0.5 days)
+### 7. Production README (02/15, 0.5 days)
 
 ### BONUS: Logged In User Profile Page
 - User will have a personal profile page that displays Recent Activity 

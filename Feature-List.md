@@ -1,4 +1,4 @@
-Yapp, a full stack clone of Yelp, is an application that allows for users, customers, and clients to rate, review, and publish their experiences of businesses and services they have received on business' profile pages.
+Yapp, a full stack clone of Yelp, is an application that allows for users, customers, and clients to rate, review, and publish their experiences of businesses and services they have received.
 
 
 ### 1. Hosting on Render (02/03, 0.5 days)

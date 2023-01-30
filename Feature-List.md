@@ -22,7 +22,7 @@ Yapp, a full stack clone of Yelp, is an application that allows for users, custo
 - Debug  
 - Style 
 
-### 4. Maps and APIs (02/07, 3 days)
+### 4. Maps, APIs, and Seed Data (02/07, 3 days)
 - Research Google Maps API and implement 
 - Create seed data for businesses 
      - Seed data will be rendered on Google Map API element 

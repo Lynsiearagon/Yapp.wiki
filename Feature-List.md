@@ -9,9 +9,10 @@ Yapp, a full stack clone of Yelp, is an application that allows for users, custo
 - User can select "Login as Demo User" to use full functionality of site without creating their own account 
 - User cannot rate, write reviews, or post photos unless logged in 
 - User can search for businesses and read reviews without being logged in 
-- Upon entering site, user will see Splash Page
+- Upon entering site, user will be met with Splash Page
      - Will allow a user the option to Sign Up or Login upon entering site
      - Will display Ad and Recent Activity 
+     - Category buttons will be displayed for quick searching by business type 
 - Debug
 - Style
 
@@ -35,11 +36,11 @@ Yapp, a full stack clone of Yelp, is an application that allows for users, custo
 ### 5. Search and Filter (02/11, 2 days)
 - User can search for a specific business by typing in business' name in search bar
      - Ex: "The Metropolitan Museum of Art", "Pete's Tavern", "Equinox"
-- User can search generic topics and receive a list of businesses that pertain to that topic
+- User can search for basic business categories and receive a list of businesses that pertain to that category 
      - Ex: "Pizza", "Restaurant", "Electrician", "Taxes", "Bar", etc.
-- Category buttons are rendered on Splash Page as suggested topics to user 
+- Category buttons are rendered on Splash Page as suggested business categories/types to user 
      - Ex: "Restaurants", "Home Services", "Beaty and Spa", etc.
-          - Topics will take user to list of businesses that pertain to that topic 
+          - Category buttons will take user to list of businesses that pertain to that business type 
 - Upon receiving list of businesses, user can filter through list to reduce list 
      - Filter selections include: Price, Suggested, Category, Features, Neighborhood, Distance 
 

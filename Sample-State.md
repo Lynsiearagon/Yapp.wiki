@@ -50,7 +50,7 @@
     errors: {
         userErrors: ["Must be signed in or create an account to perform this action."],
         sessionErrors: ["Invalid email or password"], 
-        reviewErrors: ["Review must be longer than 60 characters. Please be as detailed as possible in your descriptions."],
+        reviewErrors: ["Review must be longer than 100 characters. Please be as detailed as possible in your review."],
         businessErrors: ["You cannot remove review"]
     }
 

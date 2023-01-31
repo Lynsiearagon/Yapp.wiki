@@ -26,6 +26,7 @@
 | --- | --- | --- |
 | `id` | bigint | not null, primary key |
 | `body` | string | not null |
+|`star_rating`| integer | not null |
 | `yapper_id` | bigint | not null, indexed, foreign key | 
 | `business_id` | bigint | not null, indexed, foreign key|
 | `created_at` | datetime | not null |
@@ -36,6 +37,7 @@
 - index on `yapper_id`
 - `belongs_to yapper`
 - `belongs_to business`
+- `star_rating` `inclusion: {in: 1..5}`
 
 
 ## `businesses`
@@ -44,7 +46,17 @@
 | --- | --- | --- |
 | `id` | bigint | not null, primary key |
 | `business_name` | string | not null |
-| `yapp_id` | bigint | not null, indexed, foreign key | 
+| `location` | string | not null|
+| `hours` | time | not null|
+|  `address` | string | not null |
+| `phone_number` | string | not null |
+| `cuisine` | string | not null|
+| `price` | string | not null |
+| `website_link` | string | not null |
+| `about_business` | string | not null |
+| `photo_url` | string | not null |
+| `amenities` | string | not null |
+| `yapp_id` | bigint | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 

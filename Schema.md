@@ -56,10 +56,7 @@
 | `about_business` | string | not null |
 | `photo_url` | string | not null |
 | `amenities` | string | not null |
-| `yapp_id` | bigint | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-- `yapp_id` references `yapps`
-- index on `yapp_id`
 - `has_many yapps`

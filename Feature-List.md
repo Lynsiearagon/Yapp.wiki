@@ -35,9 +35,9 @@ Yapp, a full stack clone of Yelp, is an application that allows for users, custo
 
 ### 5. Search and Filter (02/10, 2 days)
 - User can search for a specific business by typing in business' name in search bar
-     - Ex: "The Metropolitan Museum of Art", "Pete's Tavern", "Equinox"
+     - Ex: "District Local", "Pete's Tavern", "Craft"
 - User can search for basic business categories and receive a list of businesses that pertain to that category 
-     - Ex: "Pizza", "Restaurant", "Electrician", "Taxes", "Bar", etc.
+     - Ex: "Pizza", "Restaurant", "Bar", etc.
 - Category buttons are rendered on Splash Page as suggested business categories/types to user 
      - Ex: "Restaurants", "Home Services", "Beaty and Spa", etc.
           - Category buttons will take user to list of businesses that pertain to that business type 

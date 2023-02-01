@@ -44,7 +44,7 @@
     - Still debating if I need this; I think I will need when user profile feed is created (bonus stage)
 - `users/{id}`
     - `UserProfilePage`
-- users/{id}/edit 
+- `users/{id}/edit`
     - `EditUserProfile`
 
 - `/yapp/new`
@@ -54,8 +54,8 @@
 
 - `/businesses`
     - `BusinessesIndex`
-- `/businesses/{id}
+- `/businesses/{id}`
     - `BusinessPage`
-- `/businesses/{id}/edit
+- `/businesses/{id}/edit`
     - `SuggestiveEditsForm` 
 

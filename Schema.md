@@ -49,7 +49,6 @@
 | `location` | string | not null|
 | `opening_hours` | string | not null|
 | `closing_hours` | string | not null |
-|  `address` | string | not null |
 | `phone_number` | string | not null |
 | `cuisine` | string | not null|
 | `price` | string | not null |

@@ -8,5 +8,5 @@ Welcome to the Yapp wiki!
 + [Feature List](feature-list)
 + [Schema](schema)
 + [Sample State](sample-state)
-+ [Frontend Routes and Components](front-end-routes-and-components)
++ [Frontend Routes and Components](Frontend-Routes-and-Components)
 + [Backend Routes](backend-routes)

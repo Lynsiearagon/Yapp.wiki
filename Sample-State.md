@@ -7,22 +7,30 @@
             1: {
                 id: 1,
                 first_name: user_1_first_name,
-                reviews: [review_id, review_id]
+                last_name: user_1_last_name,
+                email: user_1_email,
+                photo_url: image,
             },
             2: {
                 id: 2,
                 first_name: user_2_first_name,
-                reviews: [review_id, review_id]
+                last_name: user_1_last_name,
+                email: user_1_email,
+                photo_url: image,
             }
         },
-        reviews: {
+        yapps: {
             1: {
                 id: 1,
+                star_rating: 1-5,
+                body: body
                 yapper_id: user_id,
                 business_id: business_id
             },
             2: {
                 id: 2,
+                star_rating: 1-5,
+                body: body
                 yapper_id: user_id,
                 business_id: business_id
             }
@@ -31,11 +39,27 @@
             1: {
                 id: 1,
                 business_name: business_1_name,
+                location: address, 
+                opening_hours: hour,
+                closing_hours: hour,
+                phone_number: ###-###-####, 
+                cuisine: cuisine, 
+                price: $ - $$$$, 
+                website_link: link, 
+                about_business: body, 
                 reviews: [review_id, review_id]
             },
             2: {
                 id: 2,
                 business_name: business_2_name,
+                location: address, 
+                opening_hours: hour,
+                closing_hours: hour,
+                phone_number: ###-###-####, 
+                cuisine: cuisine, 
+                price: $ - $$$$, 
+                website_link: link, 
+                about_business: body,
                 reviews: [review_id, review_id]
             }
         }

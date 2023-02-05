@@ -9,7 +9,8 @@
      - `POST - /api/users` - creates a user 
      - `PATCH - /api/users/:id` - updates a user's profile information 
 - `session`
-     - `GET -  /api/session/new` - get sign up or login form
+     - `GET -  /api/session` - get current user
+     - `GET - /api/session` - sign up or login
      - `POST - /api/session` - log in 
      - `DELETE - /api/session` - log out 
 - `yapps`

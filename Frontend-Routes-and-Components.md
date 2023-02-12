@@ -8,6 +8,8 @@
 
 - `/signup`
     - `NewUserForm`
+-`/seeyousoon`
+    - `Log out page`
 
 - `users/:id`
     - `UserProfilePage`

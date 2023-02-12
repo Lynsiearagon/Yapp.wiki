@@ -9,7 +9,7 @@
 - `/signup`
     - `NewUserForm`
 
--`/seeyousoon`
+- `/seeyousoon`
     - `Log out page`
 
 - `users/:id`

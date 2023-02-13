@@ -42,7 +42,7 @@
 - `star_rating` `inclusion: {in: 1..5}`
 
 
-## `businesses`
+## `restaurants`
 
 | column name | data type | details | 
 | --- | --- | --- |
@@ -63,3 +63,9 @@
 | `updated_at` | datetime | not null |
 
 - `has_many yapps`
+- `index` on `business_name`
+- `index` on `location`
+- `index` on `opening_hours`
+- `index` on `closing_hours`
+- `index` on `cuisine` 
+- `index` on `price`

@@ -48,7 +48,8 @@
 | --- | --- | --- |
 | `id` | bigint | not null, primary key |
 | `restaurant_name` | string | not null |
-| `location` | point | not null|
+| `latitude` | string | not null|
+| `longitude` | string | not null |
 | `address` | string | not null |
 | `opening_hours` | string | not null|
 | `closing_hours` | string | not null |
@@ -64,7 +65,6 @@
 
 - `has_many yapps`
 - index on `business_name`
-- index on `location`
 - index on `opening_hours`
 - index on `closing_hours`
 - index on `cuisine` 

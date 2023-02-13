@@ -48,7 +48,8 @@
 | --- | --- | --- |
 | `id` | bigint | not null, primary key |
 | `business_name` | string | not null |
-| `location` | string | not null|
+| `location` | point | not null|
+| `address` | string | not null |
 | `opening_hours` | string | not null|
 | `closing_hours` | string | not null |
 | `phone_number` | string | not null |

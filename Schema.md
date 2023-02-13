@@ -47,7 +47,7 @@
 | column name | data type | details | 
 | --- | --- | --- |
 | `id` | bigint | not null, primary key |
-| `business_name` | string | not null |
+| `restaurant_name` | string | not null |
 | `location` | point | not null|
 | `address` | string | not null |
 | `opening_hours` | string | not null|
@@ -56,16 +56,16 @@
 | `cuisine` | string | not null|
 | `price` | string | not null |
 | `website_link` | string | not null |
-| `about_business` | string | not null |
+| `about_restaurant` | string | not null |
 | `photo_url` | string | not null |
 | `amenities` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 - `has_many yapps`
-- `index` on `business_name`
-- `index` on `location`
-- `index` on `opening_hours`
-- `index` on `closing_hours`
-- `index` on `cuisine` 
-- `index` on `price`
+- index on `business_name`
+- index on `location`
+- index on `opening_hours`
+- index on `closing_hours`
+- index on `cuisine` 
+- index on `price`

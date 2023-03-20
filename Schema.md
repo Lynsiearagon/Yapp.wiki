@@ -19,25 +19,25 @@
 
 - index on `email, unique: true`
 - index on `session_token, unique: true`
-- `has_many yapps`
+- `has_many reviews`
 
 
-## `yapps`
+## `reviews`
 
 | column name | data type | details | 
 | --- | --- | --- |
 | `id` | bigint | not null, primary key |
 | `body` | string | not null |
 |`star_rating`| integer | not null |
-| `yapper_id` | bigint | not null, indexed, foreign key | 
+| `reviewer_id` | bigint | not null, indexed, foreign key | 
 | `business_id` | bigint | not null, indexed, foreign key|
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-- `yapper_id` references `users`
+- `reviewer_id` references `users`
 - `business_id` references `businesses`
-- index on `yapper_id`
-- `belongs_to yapper`
+- index on `reviewer_id`
+- `belongs_to reviewer`
 - `belongs_to business`
 - `star_rating` `inclusion: {in: 1..5}`
 
@@ -63,7 +63,7 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-- `has_many yapps`
+- `has_many reviews`
 - index on `business_name`
 - index on `opening_hours`
 - index on `closing_hours`

@@ -12,7 +12,7 @@
 | `birthday` | date | |
 | `month` | string | |
 | `day` | string | |
-| `year | string | |
+| `year` | string | |
 | `photo_url` | string | |
 | `password_digest` | string | not null |
 | `session_token` | string | not null, indexed, unique |
@@ -64,7 +64,7 @@
 | `photo_url` | string | not null |
 | `amenities` | string | not null |
 | `overall_rating` | float | |
-| `total_num_reviews | integer | |
+| `total_num_reviews` | integer | |
 | `total_five_star_reviews` | integer | |
 | `total_four_star_reviews` | integer | |
 | `total_three_star_reviews` | integer | |

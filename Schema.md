@@ -27,18 +27,18 @@
 | column name | data type | details | 
 | --- | --- | --- |
 | `id` | bigint | not null, primary key |
-| `body` | string | not null |
+| `body` | text | not null |
 |`star_rating`| integer | not null |
 | `reviewer_id` | bigint | not null, indexed, foreign key | 
-| `business_id` | bigint | not null, indexed, foreign key|
+| `restaurant_id` | bigint | not null, indexed, foreign key|
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 - `reviewer_id` references `users`
-- `business_id` references `businesses`
+- `restaurant_id` references `restaurants`
 - index on `reviewer_id`
 - `belongs_to reviewer`
-- `belongs_to business`
+- `belongs_to restaurant`
 - `star_rating` `inclusion: {in: 1..5}`
 
 
@@ -64,7 +64,7 @@
 | `updated_at` | datetime | not null |
 
 - `has_many reviews`
-- index on `business_name`
+- index on `restaurant_name`
 - index on `opening_hours`
 - index on `closing_hours`
 - index on `cuisine` 

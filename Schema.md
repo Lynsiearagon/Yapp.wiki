@@ -10,6 +10,9 @@
 | `email` | string | not null, indexed, unique |
 | `zipcode` | string | not null | 
 | `birthday` | date | |
+| `month` | string | |
+| `day` | string | |
+| `year | string | |
 | `photo_url` | string | |
 | `password_digest` | string | not null |
 | `session_token` | string | not null, indexed, unique |
@@ -60,6 +63,13 @@
 | `about_restaurant` | string | not null |
 | `photo_url` | string | not null |
 | `amenities` | string | not null |
+| `overall_rating` | float | |
+| `total_num_reviews | integer | |
+| `total_five_star_reviews` | integer | |
+| `total_four_star_reviews` | integer | |
+| `total_three_star_reviews` | integer | |
+| `total_two_star_reviews` | integer | |
+| `total_one_star_reviews` | integer | |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
